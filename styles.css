@@ -1,0 +1,183 @@
+/* Global */
+body {
+    color: #40514e;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-align: center;
+    font-family: "Merriweather", serif;
+}
+
+/* Top Section */
+.top-container {
+    background-color: #e4f9f5;
+    margin-top: 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.cloud-img {
+    position: absolute;
+    top: 20px;
+    right: 10%;
+    max-width: 120px;
+}
+
+h1 {
+    color: #66bfbf;
+    font-family: "Sacramento", cursive;
+    margin: 50px auto 0 auto;
+    font-size: clamp(2.5rem, 6vw, 5rem); /* responsive font */
+    text-align: center;
+}
+
+h2 {
+    color: #66bfbf;
+    margin: 20px auto;
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+.bottom-cloud {
+    height: 100px;
+    position: absolute;
+    bottom: 50px;
+    left: 10%;
+    max-width: 150px;
+}
+
+.cool-moutain {
+    display: block;
+    margin: 50px auto 0 auto;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Profile Section */
+.circle-img img {
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    display: block;
+    margin: 70px auto 10px auto;
+}
+
+.greeting {
+    margin-bottom: 25px;
+}
+
+.intro {
+    max-width: 600px;
+    width: 90%;
+    margin: auto;
+    font-size: 18px;
+}
+
+/* Skills Section */
+.profile {
+    margin-bottom: 100px;
+}
+
+.parent {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    width: 90%;
+    max-width: 1000px;
+    margin: 50px auto;
+    text-align: left;
+}
+
+h3 {
+    color: #66bfbf;
+}
+
+.coding p,
+.Development p {
+    line-height: 1.8;
+}
+
+hr {
+    border: dotted #eaf6f6 6px;
+    border-bottom: none;
+    width: 4%;
+    margin: 100px auto;
+}
+
+/* Contact Section */
+.contact-me h3 {
+    color: #11999e;
+    font-size: clamp(1.5rem, 5vw, 3rem);
+    text-align: center;
+    font-weight: bold;
+}
+
+.contact-me p {
+    max-width: 700px;
+    width: 90%;
+    margin: 40px auto 60px;
+    line-height: 1.8;
+}
+
+.button {
+    display: flex;
+    justify-content: center;
+}
+
+a.btn {
+    background: #11cdd4;
+    background-image: linear-gradient(to bottom, #11cdd4, #11999e);
+    border-radius: 8px;
+    font-family: "Montserrat", sans-serif;
+    color: #ffffff;
+    font-size: 20px;
+    padding: 12px 28px;
+    text-decoration: none;
+    text-align: center;
+    display: inline-block;
+}
+
+/* Footer */
+footer {
+    background-color: #66bfbf;
+}
+
+/* 🌍 Responsive Media Queries */
+@media (max-width: 768px) {
+    .parent {
+        grid-template-columns: 1fr; /* stack skills vertically */
+        text-align: center;
+    }
+
+    .cloud-img,
+    .bottom-cloud {
+        display: none; /* hide extra clouds on small screens */
+    }
+
+    .intro,
+    .contact-me p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    h2 {
+        font-size: 1.8rem;
+    }
+
+    .circle-img img {
+        height: 150px;
+        width: 150px;
+    }
+
+    .parent img {
+        max-width: 100%;
+        height: auto;
+    }
+}
